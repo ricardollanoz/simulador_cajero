@@ -15,6 +15,12 @@ print("2. Retirar dinero")
 print("3. Depositar dinero")
 opcion = int(input("Elegir una opcion: "))
 
+#OPCION 1
+
+if opcion == 1:
+    print("Su saldo actual: ", saldo_inicial)
+
+
 
 
 
