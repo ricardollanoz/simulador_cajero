@@ -43,7 +43,19 @@ if opcion == 2:
                 monto_retiro = False
 
             
+#OPCION 3 DEPOSITO DE DINERO
 
+if opcion == 3:
+    monto_depositar = int(input("Ingrese el monto a depositar: "))
+    while monto_depositar:
+        if monto_depositar < 0:
+            print("saldo ingresado erroneo, Ingrese correctamente el monto ")
+            monto_depositar = int(input("Ingrese el monto a depositar: "))
+        else:
+            print("nuevo saldo", monto_depositar + saldo_inicial)
+            monto_depositar= False
+
+            
 
         
         
