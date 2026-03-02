@@ -13,9 +13,9 @@ for i in range(numero_operaciones):
     print("1. Consultar saldo")
     print("2. Retirar dinero")
     print("3. Depositar dinero")
-    print("\n" * 3)
+    print("\n")
     opcion = int(input("Elegir una opcion: "))
-    print("\n" * 3)
+    print("\n")
     if opcion != 1 and opcion != 2 and opcion != 3:
         print("Opcion invalida, cargue nuevamente el sistema")
         
@@ -26,7 +26,7 @@ for i in range(numero_operaciones):
 
         if opcion == 1:
             print("Su saldo actual: ", saldo_inicial)
-            print("\n" * 3)
+            print("\n")
 
         #OPCION 2 RETIRO DE DINERO
 
@@ -34,11 +34,11 @@ for i in range(numero_operaciones):
             monto_retiro = int(input("Ingrese el monto a retirar: "))
             if monto_retiro > saldo_inicial:
                 print("fondos insuficientes")
-                print("\n" * 3)
+                print("\n")
             if monto_retiro > 0 <= saldo_inicial:
                 print("Su retiro ha sido exitos, nuevo saldo:", saldo_inicial - monto_retiro)
                 print("Excente dia, adiós")
-                print("\n" * 3)
+                print("\n")
             
             else:
                 
@@ -63,11 +63,11 @@ for i in range(numero_operaciones):
                 if monto_depositar < 0:
                     print("saldo ingresado erroneo, Ingrese correctamente el monto ")
                     monto_depositar = int(input("Ingrese el monto a depositar: "))
-                    print("\n" * 3)
+                    print("\n")
                 else:
                     print("nuevo saldo", monto_depositar + saldo_inicial)
                     monto_depositar= False
-                    print("\n" * 3)
+                    print("\n")
 
 # FINALIZACION
 
